@@ -67,4 +67,4 @@ Speed: one 20-second recording decoded in 6.8 seconds on a laptop CPU (4 threads
 
 The base model is released under Apache-2.0. This model is a fine-tuned modification of it and is shared under the same licence. Changes: fine-tuned on Chittagonian speech and converted to ONNX. Please check that the terms of the fine-tuning dataset also allow sharing.
 
-Fine-tuned by: [Shilob Das], [12/15/2026].
+Fine-tuned by: Shilob Das,12/15/2026.
